@@ -131,11 +131,12 @@ class SavePostViewSet(viewsets.ModelViewSet):
     permission_classes = [permissions.IsAuthenticated]
 
 
-
 class SavePostItemViewSet(viewsets.ModelViewSet):
     queryset = SavePostItem.objects.all()
     serializer_class = SavePostItemSerializer
     permission_classes = [permissions.IsAuthenticated]
+
+
 
 class StoriaViewSet(viewsets.ModelViewSet):
     queryset = Storia.objects.all()

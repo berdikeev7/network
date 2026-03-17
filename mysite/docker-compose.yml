@@ -25,6 +25,10 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
+  redis:
+    image: redis:latest
+    restart: always
+
   nginx:
     build: ./nginx
     ports:

@@ -4,8 +4,11 @@ ENV PYTHONUNBUFFERED=1
 
 WORKDIR /app
 
-COPY mysite/req.txt /app/
-RUN pip install --upgrade pip && \ pip install -r req.txt
+COPY req.txt /app/
+RUN pip install --upgrade pip && \
+    pip install -r req.txt
+RUN pip install gunicorn
+RUN pip install setuptools
 
 COPY nginx/nginx.conf /etc/nginx/conf.d/
 
